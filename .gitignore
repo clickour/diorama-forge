@@ -34,3 +34,6 @@ playwright-report/
 tests/docs/.snippets/
 # Left behind when the cli test stops half way (its throwaway sample, section 3b)
 examples/zz-cli-sample-*/
+
+# 工作室分支：這個專案要進版本控制
+!projects/night-market/

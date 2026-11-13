@@ -1,0 +1,100 @@
+{
+ "name": "night-market",
+ "camera": {
+  "tilt": 48,
+  "heightBoost": 1.2
+ },
+ "light": {
+  "azimuth": 140,
+  "elevation": 45,
+  "ambient": 0.35
+ },
+ "bands": {
+  "dark": 0.22,
+  "lit": 0.62
+ },
+ "ink": "#15131a",
+ "contour": 1.25,
+ "inner": 0.9,
+ "innerInkMix": 0.6,
+ "unitsPerMeter": 47,
+ "exportScale": 2,
+ "emissive": [
+  "bulb"
+ ],
+ "translucent": {
+  "glass": 0.3
+ },
+ "palette": {
+  "steelBright": {
+   "lit": "#cac8c2",
+   "base": "#b1aea6",
+   "dark": "#63625e"
+  },
+  "steel": {
+   "lit": "#b3b1ad",
+   "base": "#8f8d86",
+   "dark": "#514f4c"
+  },
+  "steelShade": {
+   "lit": "#a8a8a4",
+   "base": "#807e79",
+   "dark": "#484745"
+  },
+  "red": {
+   "lit": "#ce7d7d",
+   "base": "#b83f3f",
+   "dark": "#672425"
+  },
+  "woodRed": {
+   "lit": "#c2957d",
+   "base": "#a6633f",
+   "dark": "#5d3825"
+  },
+  "cream": {
+   "lit": "#fcefd7",
+   "base": "#fae8c4",
+   "dark": "#8c826e"
+  },
+  "rubber": {
+   "lit": "#7d7d7d",
+   "base": "#3f3f3f",
+   "dark": "#252425"
+  },
+  "braised": {
+   "lit": "#947561",
+   "base": "#613516",
+   "dark": "#371f0e"
+  },
+  "gold": {
+   "lit": "#c0a283",
+   "base": "#a27648",
+   "dark": "#5b422a"
+  },
+  "chicken": {
+   "lit": "#ede9dc",
+   "base": "#e5dfcb",
+   "dark": "#807d72"
+  },
+  "green": {
+   "lit": "#c8e1b7",
+   "base": "#add395",
+   "dark": "#617654"
+  },
+  "kelp": {
+   "lit": "#6c816c",
+   "base": "#274527",
+   "dark": "#172817"
+  },
+  "glass": {
+   "lit": "#ceeae5",
+   "base": "#b8e0d9",
+   "dark": "#677d7a"
+  },
+  "bulb": {
+   "lit": "#f9f7ef",
+   "base": "#f6f3e7",
+   "dark": "#898882"
+  }
+ }
+}

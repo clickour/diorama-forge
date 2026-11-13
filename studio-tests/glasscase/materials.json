@@ -1,0 +1,22 @@
+{
+ "Emissive_Bulb": "bulb",
+ "Food_Braised": "braised",
+ "Food_Braised_Gold": "gold",
+ "Food_Chicken": "chicken",
+ "Food_Kelp": "kelp",
+ "Food_RiceBlood": "braised",
+ "Food_Stem": "green",
+ "Food_Vegetable": "green",
+ "Gas_Gray": "steel",
+ "Glass_Clear": "glass",
+ "Glass_Display": "glass",
+ "Paper_Cream": "cream",
+ "Plastic_Red": "red",
+ "Rubber_DarkBrown": "rubber",
+ "Screen_Navy": "rubber",
+ "Steel_Bright": "steelBright",
+ "Steel_Dark": "steelShade",
+ "Steel_Mid": "steel",
+ "Wood": "woodRed",
+ "*": "steel"
+}
