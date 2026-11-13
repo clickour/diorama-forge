@@ -1,0 +1,24 @@
+{
+ "camera": {
+  "tilt": 48,
+  "heightBoost": 1.2
+ },
+ "light": {
+  "azimuth": 140,
+  "elevation": 45
+ },
+ "bands": {
+  "dark": 0.22,
+  "lit": 0.62
+ },
+ "tone": {
+  "dark": 0.45,
+  "lit": 1.25
+ },
+ "ink": "#0d0b12",
+ "contour": 1.25,
+ "inner": 0.8,
+ "innerAlpha": 0.45,
+ "unitsPerMeter": 47,
+ "exportScale": 2
+}
